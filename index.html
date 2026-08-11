@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6157e7" />
+    <title>CampusOS — Your student life, organized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="upgrade.css" />
+    <link rel="stylesheet" href="editorial.css" />
+    <link rel="stylesheet" href="highend.css" />
+    <link rel="stylesheet" href="vault.css" />
+    <link rel="stylesheet" href="interactions.css" />
+    <link rel="stylesheet" href="campus.css" />
+  </head>
+  <body>
+    <section class="editorial-hero" aria-label="SpendWise introduction">
+      <div class="editorial-nav"><a href="#top" class="editorial-brand">CAMPUS<span>OS</span></a><div><a href="#dashboard">DASHBOARD</a><a href="#goals">MONEY</a><a href="#student-life">STUDENT LIFE</a></div><a class="nav-cta" href="#dashboard">START NOW ↗</a></div>
+      <div class="hero-orbit one"></div><div class="hero-orbit two"></div>
+      <p class="hero-kicker">THE STUDENT SUPER APP FOR THE NEXT GENERATION <span>✦</span></p>
+      <h1>STUDENT<br/><em>LIFE.</em></h1>
+      <div class="hero-bottom"><p>YOUR MONEY. YOUR STUDY.<br/>YOUR CAMPUS. YOUR RULES.</p><a class="enter-button" href="#dashboard">ENTER CAMPUSOS <span>↓</span></a><p class="hero-number">01 — 26<br/><small>MAKE IT COUNT</small></p></div>
+    </section>
+    <main class="app-shell" id="dashboard">
+      <aside class="sidebar">
+        <a class="brand" href="#top"><span class="brand-mark">C</span><span>CampusOS<small>STUDENT SUPER APP</small></span></a>
+        <nav aria-label="Primary navigation">
+          <a class="nav-link active" href="#top">⌂ <span>Overview</span></a>
+          <a class="nav-link" href="#expenses">▤ <span>All expenses</span></a>
+          <a class="nav-link" href="#insights">◔ <span>Insights</span></a>
+          <a class="nav-link" href="#goals">◎ <span>Savings goals</span></a>
+          <a class="nav-link" href="#student-tools">✦ <span>Student tools</span></a>
+          <a class="nav-link" href="#student-life">◉ <span>Student life</span></a>
+        </nav>
+        <div class="sidebar-tip"><span>✦</span><p><strong>Small steps win.</strong><br />Track every little expense for a clearer month.</p></div>
+        <button class="text-button" id="themeToggle" type="button">☾ Switch theme</button>
+      </aside>
+
+      <section class="content" id="top">
+        <header class="topbar">
+          <div><p class="eyebrow" id="todayLabel"></p><h1>Good to see you, <span>student.</span></h1></div>
+          <button class="profile" type="button" aria-label="Profile"><span>SW</span><b>⌄</b></button>
+        </header>
+
+        <section class="hero-card">
+          <div><p class="eyebrow">MONTHLY BUDGET</p><h2 id="budgetDisplay">₹0</h2><p class="hero-copy">Set your plan, then make every rupee count.</p></div>
+          <div class="hero-actions"><button id="addIncomeButton" class="secondary-button solid" type="button">+ Add income</button><button id="setBudgetButton" class="secondary-button" type="button">Edit budget</button></div>
+          <div class="budget-ring" id="budgetRing"><span id="budgetPercent">0%</span><small>used</small></div>
+        </section>
+
+        <section class="stats" aria-label="Monthly budget overview">
+          <article><span class="stat-icon purple">↗</span><div><p>Spent this month</p><h3 id="spentDisplay">₹0</h3><small id="spentChange">No expenses yet</small></div></article>
+          <article><span class="stat-icon green">✦</span><div><p>Remaining</p><h3 id="remainingDisplay">₹0</h3><small id="remainingText">Set a budget to begin</small></div></article>
+          <article><span class="stat-icon orange">◎</span><div><p>Daily average</p><h3 id="dailyDisplay">₹0</h3><small>Based on this month</small></div></article>
+        </section>
+
+        <section class="financial-focus" id="goals">
+          <article class="income-card">
+            <div class="panel-heading"><div><p class="eyebrow">MONEY IN</p><h2>Your monthly income</h2></div><span class="income-icon">↓</span></div>
+            <h3 id="incomeDisplay">₹0</h3><p id="incomeMessage">Add your allowance, scholarship, or part-time income.</p>
+            <div class="income-bar"><span id="incomeBar"></span></div><div class="income-bottom"><span>Total available</span><strong id="availableDisplay">₹0</strong></div>
+          </article>
+          <article class="goal-card">
+            <div class="panel-heading"><div><p class="eyebrow">YOUR NEXT WIN</p><h2 id="goalName">Create a savings goal</h2></div><button id="setGoalButton" class="mini-button" type="button">Set goal</button></div>
+            <div class="goal-content"><span class="goal-emoji" id="goalEmoji">🎯</span><div><h3 id="goalProgress">₹0 <small>saved</small></h3><p id="goalMessage">Choose something worth saving for.</p></div></div>
+            <div class="goal-track"><span id="goalBar"></span></div><div class="goal-foot"><span id="goalPercent">0% complete</span><span id="goalTarget">No target set</span></div>
+          </article>
+        </section>
+
+        <section class="vault-section" id="student-tools">
+          <div class="section-title"><div><p class="eyebrow">YOUR DIGITAL MONEY SPACE</p><h2>Save with intention.</h2></div><button id="openVaultButton" class="outline-button" type="button">+ Create vault</button></div>
+          <div class="vault-grid" id="vaultGrid"></div>
+        </section>
+
+        <section class="tool-grid">
+          <article class="tool-card challenge-card"><p class="eyebrow">WEEKLY CHALLENGE</p><h2>No-spend day</h2><p>Skip one unnecessary purchase today and move ₹50 toward your future.</p><div class="challenge-row"><span id="challengeStatus">Not started</span><button id="challengeButton" type="button">Accept challenge</button></div></article>
+          <article class="tool-card"><p class="eyebrow">SPLIT BILL</p><h2>Who owes what?</h2><div class="mini-form"><input id="splitAmount" type="number" min="1" placeholder="Total bill ₹"/><input id="splitPeople" type="number" min="2" placeholder="People"/><button id="splitButton" type="button">Calculate</button></div><p class="tool-result" id="splitResult">Add an amount and group size.</p></article>
+          <article class="tool-card future-card"><p class="eyebrow">FUTURE-ME SIMULATOR</p><h2>Small savings, big move.</h2><div class="mini-form"><input id="futureWeekly" type="number" min="1" placeholder="Save each week ₹"/><button id="futureButton" type="button">See 6 months</button></div><p class="tool-result" id="futureResult">What could you save by January?</p></article>
+        </section>
+
+        <section class="student-life" id="student-life">
+          <div class="section-title"><div><p class="eyebrow">YOUR COMPLETE STUDENT SPACE</p><h2>Beyond money.</h2></div><span class="live-dot">● LIVE TODAY</span></div>
+          <div class="life-grid">
+            <article class="life-card study-life"><span class="life-icon">▣</span><p class="eyebrow">STUDY HUB</p><h3>Focus, not chaos.</h3><div class="life-list"><span>✓ Review linked lists</span><span>○ Finish DS assignment</span><span>○ 30 min coding practice</span></div><button class="life-action" data-life-action="Focus timer started for 25 minutes.">Start focus timer →</button></article>
+            <article class="life-card hostel-life"><span class="life-icon">⌂</span><p class="eyebrow">HOSTEL LIFE</p><h3>Tonight at the mess</h3><p class="life-copy">Paneer · Roti · Rice<br/><small>Mess Hall · 8:00 PM</small></p><div class="hostel-pills"><span>Wi-Fi due: 18 Aug</span><span>Laundry: 2 items</span></div><button class="life-action" data-life-action="Hostel help desk will be available in the full version.">Open hostel hub →</button></article>
+            <article class="life-card campus-life"><span class="life-icon">◉</span><p class="eyebrow">CAMPUS + COMMUNITY</p><h3>What’s happening</h3><div class="life-list"><span>● Coding Club workshop · 4 PM</span><span>● 3 students need a study partner</span><span>● Used Calculus book · ₹180</span></div><button class="life-action" data-life-action="Campus discovery is your next module.">Explore campus →</button></article>
+            <article class="life-card career-life"><span class="life-icon">↗</span><p class="eyebrow">CAREER CORNER</p><h3>Build your future.</h3><p class="life-copy">Keep your skills, internships, and placement preparation in one home.</p><button class="life-action" data-life-action="Career tracker added to your product roadmap.">Open career plan →</button></article>
+          </div>
+        </section>
+
+        <section class="workspace">
+          <article class="panel add-panel">
+            <div class="panel-heading"><div><p class="eyebrow">QUICK ADD</p><h2>Add an expense</h2></div><span class="sparkle">✦</span></div>
+            <form id="expenseForm">
+              <label>Amount <span>(₹)</span><input id="amount" type="number" min="1" step="1" placeholder="e.g. 250" required /></label>
+              <label>Category<select id="category" required><option value="Food">🍜 Food</option><option value="Travel">🚌 Travel</option><option value="Rent">🏠 Rent</option><option value="Books">📚 Books</option><option value="Fun">🎮 Fun</option><option value="Health">💊 Health</option><option value="Other">✦ Other</option></select></label>
+              <label class="wide">Note <input id="note" maxlength="48" placeholder="What was this for?" /></label>
+              <label class="wide">Date <input id="date" type="date" required /></label>
+              <button class="primary-button wide" type="submit">Add expense <span>→</span></button>
+            </form>
+          </article>
+
+          <article class="panel insights-panel" id="insights">
+            <div class="panel-heading"><div><p class="eyebrow">SPENDING BREAKDOWN</p><h2>Where did it go?</h2></div><select id="monthSelect" aria-label="Select month"></select></div>
+            <div class="chart-area"><div class="donut" id="donut"><div><strong id="donutTotal">₹0</strong><small>total spent</small></div></div><div class="legend" id="categoryLegend"></div></div>
+          </article>
+        </section>
+
+        <section class="panel expenses-panel" id="expenses">
+          <div class="panel-heading"><div><p class="eyebrow">RECENT ACTIVITY</p><h2>Your expenses</h2></div><button id="clearButton" class="clear-button" type="button">Clear all</button></div>
+          <div class="expense-toolbar"><select id="filterCategory" aria-label="Filter by category"><option value="All">All categories</option><option>Food</option><option>Travel</option><option>Rent</option><option>Books</option><option>Fun</option><option>Health</option><option>Other</option></select><p id="expenseCount">0 expenses</p></div>
+          <div class="expense-list" id="expenseList"><div class="empty-state"><span>☁</span><h3>Your spending story starts here.</h3><p>Add your first expense to see it here.</p></div></div>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="budgetDialog"><form method="dialog" id="budgetForm"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">SET YOUR LIMIT</p><h2>Monthly budget</h2><p>Choose an amount that feels realistic for this month.</p><label>Budget in rupees<input id="budgetInput" type="number" min="0" step="100" placeholder="e.g. 10000" required /></label><button class="primary-button" value="default" type="submit">Save budget →</button></form></dialog>
+    <dialog id="incomeDialog"><form method="dialog" id="incomeForm"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">MONEY IN</p><h2>Add income</h2><p>Add allowance, scholarship, salary, or any money you receive.</p><label>Amount in rupees<input id="incomeInput" type="number" min="1" step="1" placeholder="e.g. 5000" required /></label><label>Source<input id="incomeSource" maxlength="32" placeholder="e.g. Monthly allowance" required /></label><label>Date received<input id="incomeDate" type="date" required /></label><button class="primary-button" value="default" type="submit">Add income →</button></form></dialog>
+    <dialog id="goalDialog"><form method="dialog" id="goalForm"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">SAVE WITH PURPOSE</p><h2>Your savings goal</h2><p>Give your money a reason to stay in your pocket.</p><label>What are you saving for?<input id="goalInput" maxlength="32" placeholder="e.g. A new laptop" required /></label><label>Target in rupees<input id="goalAmount" type="number" min="1" step="100" placeholder="e.g. 50000" required /></label><label>Pick an icon<select id="goalIcon"><option value="💻">💻 Laptop</option><option value="✈️">✈️ Trip</option><option value="📚">📚 Course / books</option><option value="🎧">🎧 Something special</option><option value="🎯">🎯 Other goal</option></select></label><button class="primary-button" value="default" type="submit">Save goal →</button></form></dialog>
+    <dialog id="vaultDialog"><form method="dialog" id="vaultForm"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">VIRTUAL SAVINGS VAULT</p><h2>Create a vault</h2><p>Organize money you plan to save. This is a private tracker—not a real bank account.</p><label>Vault name<input id="vaultInput" maxlength="25" placeholder="e.g. Emergency fund" required /></label><label>Goal amount<input id="vaultAmount" type="number" min="1" step="100" placeholder="e.g. 5000" required /></label><label>Icon<select id="vaultIcon"><option value="🛟">🛟 Emergency</option><option value="💻">💻 Laptop</option><option value="✈️">✈️ Trip</option><option value="🎓">🎓 Education</option><option value="✨">✨ Other</option></select></label><button class="primary-button" value="default" type="submit">Create vault →</button></form></dialog>
+    <button class="ai-fab" id="aiOpenButton" type="button" aria-label="Open SpendWise assistant">✦ <span>Ask Wise</span></button>
+    <section class="ai-panel" id="aiPanel" aria-label="SpendWise Assistant" hidden><div class="ai-head"><div><span>✦</span><strong>Wise, your money buddy</strong><small>ONLINE · PRIVATE TO THIS BROWSER</small></div><button id="aiCloseButton" type="button">×</button></div><div class="ai-messages" id="aiMessages"><div class="bot-message">Hey! I’m Wise. Ask me about your budget, savings, or how this app works.</div></div><div class="ai-suggestions"><button type="button">Can I spend today?</button><button type="button">Explain vaults</button><button type="button">How do I save more?</button></div><form id="aiForm"><input id="aiInput" placeholder="Ask Wise anything…" maxlength="120" /><button type="submit">↑</button></form></section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div class="cursor-dot"></div><div class="cursor-ring"></div>
+    <script src="app.js"></script>
+    <script src="interactions.js"></script>
+    <script src="campus.js"></script>
+  </body>
+</html>
